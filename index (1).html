@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shivakumar Mailaram | SAP CPI Integration</title>
+<meta name="description" content="SAP CPI fresher with hands-on integration projects.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;700&display=swap">
+<style>
+:root{color-scheme:light;--bg:#f7f9fc;--ink:#14233b;--soft:#52627a;--line:#cfd9e8;--box:#fff;--accent:#0a63b0}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#0f1a2b;--ink:#e8eef7;--soft:#a3b2c8;--line:#2b3c58;--box:#172640;--accent:#6bb6ff}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "IBM Plex Sans",Arial,sans-serif}
+main{max-width:820px;margin:auto;padding:56px 20px}
+h1{font-size:clamp(2rem,6vw,3.2rem);line-height:1.1;margin:0 0 8px}
+h2{margin:56px 0 16px;padding-bottom:8px;border-bottom:2px solid var(--ink)}
+h3{margin:32px 0 4px}
+a{color:var(--accent)}
+.role{font-size:1.2rem;color:var(--soft);margin:0 0 16px}
+nav{display:flex;flex-wrap:wrap;gap:20px;font-weight:500}
+.flow{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:16px 0;padding:0;list-style:none}
+.flow li{background:var(--box);border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:.9rem}
+.flow li+li::before{content:"› ";color:var(--accent);font-weight:700}
+img{max-width:100%;border:1px solid var(--line);border-radius:6px;margin-top:12px}
+dt{font-weight:700}dd{margin:0 0 12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Shivakumar Mailaram</h1>
+<p class="role">SAP CPI (Cloud Integration) fresher</p>
+<p>B.Tech graduate who builds and tests integration flows with secure file delivery, data transformation and Groovy scripting.</p>
+<nav>
+<a href="resume.pdf">Download resume</a>
+<a href="https://linkedin.com/in/shivakumar-mailaram">LinkedIn</a>
+<a href="https://github.com/shivamailaram">GitHub</a>
+</nav>
+</header>
+
+<h2>Integration projects</h2>
+
+<h3>End-to-end secure bank payment integration</h3>
+<p>Payment data must reach a receiving server in CSV format without being readable in transit or storage. This flow converts the XML request, encrypts it and delivers it over SFTP. Built on the SAP BTP Integration Suite trial.</p>
+<ul class="flow" aria-label="Integration flow">
+<li>HTTPS sender</li><li>Content Modifier</li><li>Groovy: XML to CSV</li><li>PGP Encryptor</li><li>SFTP receiver</li>
+</ul>
+<p>PGP output uses AES-128, ZLIB compression and ASCII armor. I tested it with Postman and CPI monitoring, and checked the encrypted files on the SFTP server.</p>
+<img src="bank-iflow.png" alt="Bank payment iFlow in SAP CPI" onerror="this.remove()">
+<img src="bank-postman.png" alt="Postman test of the bank payment flow" onerror="this.remove()">
+<img src="bank-sftp.png" alt="Encrypted files on the SFTP server" onerror="this.remove()">
+
+<h3>Sales order integration</h3>
+<p>A sales order sent as JSON needs to reach a receiving system as XML. This flow accepts the request, maps it against an XSD and forwards it.</p>
+<ul class="flow" aria-label="Integration flow">
+<li>HTTPS sender</li><li>JSON to XML</li><li>XSD mapping</li><li>HTTP receiver</li>
+</ul>
+<p>Tested with Postman.</p>
+<img src="sales-iflow.png" alt="Sales order iFlow in SAP CPI" onerror="this.remove()">
+<img src="sales-postman.png" alt="Postman test of the sales order flow" onerror="this.remove()">
+
+<h2>Skills</h2>
+<dl>
+<dt>Integration</dt><dd>SAP CPI, REST, OData, IDoc, HTTP and SFTP adapters</dd>
+<dt>Scripting and security</dt><dd>Groovy, PGP encryption, Python basics</dd>
+<dt>Testing</dt><dd>Postman, CPI monitoring</dd>
+</dl>
+
+<h2>Other work</h2>
+<h3>Smart career guidance system</h3>
+<p>A Flask web app that suggests a career path from subject scores and interests, using scikit-learn models trained on a small dataset I created. <a href="https://github.com/shivamailaram/smart-career-project">View the code</a></p>
+
+<h2>Education</h2>
+<p>B.Tech, Jyothishmathi Institute of Technology and Science, Karimnagar (2022–2025)</p>
+</main>
+</body>
+</html>
